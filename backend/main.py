@@ -3,6 +3,7 @@ import smtplib
 import time
 from collections import defaultdict
 from email.message import EmailMessage
+from pathlib import Path
 from typing import Dict, List
 
 from dotenv import load_dotenv
@@ -10,7 +11,7 @@ from fastapi import FastAPI, HTTPException, Request
 from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel, EmailStr, Field
 
-load_dotenv()
+load_dotenv(Path(__file__).resolve().parent / ".env")
 
 app = FastAPI(title="Kartikey Sharma Portfolio Contact API", version="1.0.0")
 

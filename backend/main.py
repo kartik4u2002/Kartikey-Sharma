@@ -56,6 +56,11 @@ def _check_rate_limit(client_ip: str) -> None:
     _ip_request_log[client_ip] = recent
 
 
+@app.get("/")
+def root():
+    return {"service": "Kartikey Sharma Portfolio Contact API", "status": "ok"}
+
+
 @app.get("/health")
 def health_check():
     smtp_configured = all(
@@ -71,7 +76,8 @@ def send_contact_message(payload: ContactRequest, request: Request):
     if payload.website.strip():
         raise HTTPException(status_code=400, detail="Invalid submission.")
 
-    client_ip = request.client.host if request.client else "unknown"
+    forwarded_for = request.headers.get("x-forwarded-for", "").split(",")[0].strip()
+    client_ip = forwarded_for or (request.client.host if request.client else "unknown")
     _check_rate_limit(client_ip)
 
     smtp_host = os.getenv("SMTP_HOST", "").strip()

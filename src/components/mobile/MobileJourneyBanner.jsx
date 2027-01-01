@@ -47,9 +47,9 @@ export function MobileJourneyBanner() {
       aria-label={JOURNEY_BANNER.title}
     >
       <div className="mb-2.5">
-        <h2 className="text-xs font-bold text-ink-primary tracking-tight leading-snug">
+        <p className="text-xs font-bold text-ink-primary tracking-tight leading-snug">
           {JOURNEY_BANNER.title}
-        </h2>
+        </p>
         <p className="text-[11px] text-ink-secondary mt-0.5">
           Tap any milestone bar to view details
         </p>

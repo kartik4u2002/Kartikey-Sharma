@@ -1,6 +1,5 @@
 import { useState } from 'react';
 import { Menu, X } from 'lucide-react';
-import { AnimatePresence, motion } from 'framer-motion';
 import { NAV_ITEMS, PROFILE } from '../../data/profile';
 import { ResumeButton } from '../shared/ResumeButton';
 import { ThemeToggle } from '../shared/ThemeToggle';
@@ -13,7 +12,7 @@ export function MobileNavbar({ activeSection }) {
   };
 
   return (
-    <header className="sticky top-0 z-40 bg-card/95 backdrop-blur-sm border-b border-line">
+    <header className="sticky top-0 z-40 bg-card border-b border-line">
       <div className="px-3.5 h-14 flex items-center justify-between gap-2">
         <a
           href="#home"
@@ -48,52 +47,46 @@ export function MobileNavbar({ activeSection }) {
         </div>
       </div>
 
-      <AnimatePresence>
-        {menuOpen ? (
-          <motion.nav
-            id="mobile-nav-drawer"
-            aria-label="Mobile navigation"
-            initial={{ opacity: 0, height: 0 }}
-            animate={{ opacity: 1, height: 'auto' }}
-            exit={{ opacity: 0, height: 0 }}
-            transition={{ duration: 0.18 }}
-            className="overflow-hidden border-t border-line bg-card"
-          >
-            <div className="px-3.5 py-3 space-y-1">
-              {NAV_ITEMS.map((item) => {
-                const isActive = activeSection === item.id;
-                return (
-                  <a
-                    key={item.id}
-                    href={`#${item.id}`}
-                    onClick={handleLinkClick}
-                    aria-current={isActive ? 'page' : undefined}
-                    className={`flex items-center justify-between px-3 py-2.5 rounded text-sm font-medium transition-colors ${
-                      isActive
-                        ? 'bg-brand-light text-brand-ink'
-                        : 'text-ink-primary hover:bg-subtle'
-                    }`}
-                  >
-                    <span>{item.label}</span>
-                    {isActive ? (
-                      <span className="w-1.5 h-1.5 rounded-full bg-brand-ink" aria-hidden="true" />
-                    ) : null}
-                  </a>
-                );
-              })}
+      {menuOpen ? (
+        <nav
+          id="mobile-nav-drawer"
+          aria-label="Mobile navigation"
+          className="border-t border-line bg-card"
+        >
+          <div className="px-3.5 py-3 space-y-1">
+            {NAV_ITEMS.map((item) => {
+              const isActive = activeSection === item.id;
+              return (
+                <a
+                  key={item.id}
+                  href={`#${item.id}`}
+                  onClick={handleLinkClick}
+                  aria-current={isActive ? 'page' : undefined}
+                  className={`flex items-center justify-between px-3 py-2.5 rounded text-sm font-medium transition-colors ${
+                    isActive
+                      ? 'bg-brand-light text-brand-ink'
+                      : 'text-ink-primary hover:bg-subtle'
+                  }`}
+                >
+                  <span>{item.label}</span>
+                  {isActive ? (
+                    <span className="w-1.5 h-1.5 rounded-full bg-brand-ink" aria-hidden="true" />
+                  ) : null}
+                </a>
+              );
+            })}
 
-              <div className="pt-2 border-t border-line">
-                <ResumeButton
-                  variant="primary"
-                  label="Download Resume"
-                  fullWidth
-                  className="py-2.5"
-                />
-              </div>
+            <div className="pt-2 border-t border-line">
+              <ResumeButton
+                variant="primary"
+                label="Download Resume"
+                fullWidth
+                className="py-2.5"
+              />
             </div>
-          </motion.nav>
-        ) : null}
-      </AnimatePresence>
+          </div>
+        </nav>
+      ) : null}
     </header>
   );
 }

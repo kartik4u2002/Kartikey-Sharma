@@ -4,7 +4,7 @@ import { ThemeToggle } from '../shared/ThemeToggle';
 
 export function DesktopNavbar({ activeSection, isTablet = false }) {
   return (
-    <header className="sticky top-0 z-40 bg-card/95 backdrop-blur-sm border-b border-line">
+    <header className="sticky top-0 z-40 bg-card border-b border-line">
       <div
         className={`max-w-[1160px] mx-auto h-16 flex items-center justify-between ${
           isTablet ? 'px-3 gap-1.5' : 'px-4 lg:px-6 gap-2 lg:gap-4'

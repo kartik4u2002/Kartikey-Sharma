@@ -1,5 +1,4 @@
 import { BadgeCheck, MapPin, Send } from 'lucide-react';
-import { motion } from 'framer-motion';
 import { PROFILE } from '../../data/profile';
 import { InstitutionBadge } from '../shared/InstitutionBadge';
 import { ResumeButton } from '../shared/ResumeButton';
@@ -9,23 +8,23 @@ import { DesktopJourneyBanner } from './DesktopJourneyBanner';
 export function DesktopProfile({ isTablet = false }) {
   return (
     <section id="home" aria-label="Profile overview">
-      <motion.div
-        initial={{ opacity: 0, y: 8 }}
-        animate={{ opacity: 1, y: 0 }}
-        transition={{ duration: 0.25 }}
-        className="bg-card border border-line rounded-md shadow-card overflow-hidden"
-      >
+      <div className="bg-card border border-line rounded-md shadow-card overflow-hidden animate-fadeIn">
         <DesktopJourneyBanner isTablet={isTablet} />
 
         <div className="px-6 pb-6">
           <div className="relative z-20 flex items-end justify-between -mt-16 lg:-mt-[72px] mb-3 pointer-events-none">
-            <img
-              src={PROFILE.avatar}
-              alt={`${PROFILE.name} profile photograph`}
-              width={144}
-              height={144}
-              className="w-32 h-32 lg:w-36 lg:h-36 rounded-full object-cover border-4 border-card bg-card shadow-sm pointer-events-auto"
-            />
+            <picture>
+              <source srcSet={PROFILE.avatarWebp} type="image/webp" />
+              <img
+                src={PROFILE.avatar}
+                alt={`${PROFILE.name}, Software Engineer and Python Developer`}
+                width={144}
+                height={144}
+                fetchpriority="high"
+                decoding="async"
+                className="w-32 h-32 lg:w-36 lg:h-36 rounded-full object-cover border-4 border-card bg-card shadow-sm pointer-events-auto"
+              />
+            </picture>
           </div>
 
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
@@ -92,7 +91,7 @@ export function DesktopProfile({ isTablet = false }) {
             </div>
           </div>
         </div>
-      </motion.div>
+      </div>
     </section>
   );
 }

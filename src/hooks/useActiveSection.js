@@ -4,30 +4,49 @@ export function useActiveSection(sectionIds) {
   const [activeSection, setActiveSection] = useState(sectionIds[0] || 'home');
 
   useEffect(() => {
-    const handleScroll = () => {
-      const scrollPosition = window.scrollY + 120;
+    if (typeof IntersectionObserver === 'undefined') {
+      return undefined;
+    }
 
-      let current = sectionIds[0] || 'home';
-      for (const id of sectionIds) {
-        const element = document.getElementById(id);
-        if (element) {
-          const top = element.offsetTop;
-          if (scrollPosition >= top) {
-            current = id;
+    const visibleRatios = new Map();
+
+    const observer = new IntersectionObserver(
+      (entries) => {
+        for (const entry of entries) {
+          visibleRatios.set(
+            entry.target.id,
+            entry.isIntersecting ? entry.intersectionRatio : 0
+          );
+        }
+
+        let bestId = null;
+        let bestRatio = 0;
+        for (const id of sectionIds) {
+          const ratio = visibleRatios.get(id) || 0;
+          if (ratio > bestRatio) {
+            bestRatio = ratio;
+            bestId = id;
           }
         }
+
+        if (bestId) {
+          setActiveSection(bestId);
+        }
+      },
+      {
+        rootMargin: '-18% 0px -55% 0px',
+        threshold: [0, 0.15, 0.35, 0.6],
       }
+    );
 
-      if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 24) {
-        current = sectionIds[sectionIds.length - 1] || current;
+    for (const id of sectionIds) {
+      const el = document.getElementById(id);
+      if (el) {
+        observer.observe(el);
       }
+    }
 
-      setActiveSection(current);
-    };
-
-    handleScroll();
-    window.addEventListener('scroll', handleScroll, { passive: true });
-    return () => window.removeEventListener('scroll', handleScroll);
+    return () => observer.disconnect();
   }, [sectionIds]);
 
   return activeSection;

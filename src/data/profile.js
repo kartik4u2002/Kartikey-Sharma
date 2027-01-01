@@ -11,7 +11,9 @@ export const PROFILE = {
     'Experienced in Python development, backend engineering, enterprise document migration systems, and machine learning.',
     'Interested in designing reliable systems and transforming complex problems into practical engineering solutions.',
   ],
+  websiteUrl: 'https://kartikey-sharma-backend.vercel.app/',
   avatar: '/assets/profile/profile.jpg',
+  avatarWebp: '/assets/profile/profile.webp',
   banner: '/assets/banners/profile-banner.svg',
   resumeUrl: '/assets/profile/resume.pdf',
   resumeDownloadName: 'Kartikey_Sharma_Resume.pdf',
@@ -24,7 +26,7 @@ export const PROFILE = {
     {
       id: 'linkedin',
       label: 'LinkedIn',
-      url: 'https://www.linkedin.com/in/kartikeysharma2002/',
+      url: 'https://www.linkedin.com/in/kartik4u2002/',
     },
     {
       id: 'leetcode',

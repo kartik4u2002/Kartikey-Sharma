@@ -13,13 +13,18 @@ export function MobileProfile() {
 
         <div className="px-4 pb-4">
           <div className="relative z-20 flex justify-center -mt-12 mb-3">
-            <img
-              src={PROFILE.avatar}
-              alt={`${PROFILE.name} profile photograph`}
-              width={96}
-              height={96}
-              className="w-24 h-24 rounded-full object-cover border-4 border-card bg-card shadow-sm"
-            />
+            <picture>
+              <source srcSet={PROFILE.avatarWebp} type="image/webp" />
+              <img
+                src={PROFILE.avatar}
+                alt={`${PROFILE.name}, Software Engineer and Python Developer`}
+                width={96}
+                height={96}
+                fetchpriority="high"
+                decoding="async"
+                className="w-24 h-24 rounded-full object-cover border-4 border-card bg-card shadow-sm"
+              />
+            </picture>
           </div>
 
           <div className="flex items-center gap-1.5">

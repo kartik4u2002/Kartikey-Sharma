@@ -61,7 +61,9 @@ export function SocialLinks({
             href={social.url}
             target={isExternal ? '_blank' : undefined}
             rel={isExternal ? 'noopener noreferrer' : undefined}
-            aria-label={social.label}
+            aria-label={
+              isEmail && showEmailLabel ? PROFILE.email : social.label
+            }
             title={social.label}
             className={`inline-flex items-center gap-1.5 rounded border border-line bg-card px-2.5 py-1.5 text-xs font-medium text-ink-primary hover:border-brand-ink hover:text-brand-ink hover:bg-brand-light transition-colors focus:outline-none focus:ring-2 focus:ring-focus/30 ${
               isEmail && showEmailLabel ? 'max-w-full' : ''

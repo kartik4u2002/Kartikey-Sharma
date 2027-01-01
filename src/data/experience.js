@@ -17,7 +17,7 @@ export const EXPERIENCES = [
     id: 'flying-stocks',
     position: 'AI / Python Engineering Intern',
     company: 'Flying Stocks Technologies',
-    duration: 'July 2026 – Sept 2026',
+    duration: 'July 2026 – September 2026',
     isCurrent: false,
     responsibilities: [
       'Developed an AI-powered voice agent for automated outbound calling and CRM follow-ups.',

@@ -25,8 +25,8 @@ export function DesktopProjects() {
           id="desktop-projects-heading"
           className="grid grid-cols-1 md:grid-cols-2 gap-4"
         >
-          {PROJECTS.map((project) => (
-            <ProjectCard key={project.id} project={project} />
+          {PROJECTS.map((project, index) => (
+            <ProjectCard key={project.id} project={project} eager={index < 2} />
           ))}
         </div>
       </div>

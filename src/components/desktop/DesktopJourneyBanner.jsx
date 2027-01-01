@@ -63,9 +63,9 @@ export function DesktopJourneyBanner({ isTablet = false }) {
       {/* Top header positioned cleanly above the left avatar clearance */}
       <div className="relative z-10 px-6 pt-4 flex items-start justify-between gap-4">
         <div className="min-w-0">
-          <h2 className="text-sm lg:text-base font-bold text-ink-primary tracking-tight">
+          <p className="text-sm lg:text-base font-bold text-ink-primary tracking-tight">
             {JOURNEY_BANNER.title}
-          </h2>
+          </p>
           <p className="text-[11px] lg:text-xs text-ink-secondary mt-0.5">
             {JOURNEY_BANNER.subtitle}
           </p>

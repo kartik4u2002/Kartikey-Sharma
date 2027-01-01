@@ -55,7 +55,7 @@ function ProjectActions({ project, compact }) {
   );
 }
 
-export function ProjectCard({ project, compact = false }) {
+export function ProjectCard({ project, compact = false, eager = false }) {
   const Icon = PROJECT_ICONS[project.iconKey] || Layers;
 
   return (
@@ -65,7 +65,9 @@ export function ProjectCard({ project, compact = false }) {
           <img
             src={project.image}
             alt={project.imageAlt || `${project.title} architecture preview`}
-            loading="lazy"
+            width={640}
+            height={240}
+            loading={eager ? 'eager' : 'lazy'}
             decoding="async"
             className="w-full aspect-[8/3] object-contain block"
           />

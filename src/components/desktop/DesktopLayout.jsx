@@ -7,7 +7,7 @@ import { DesktopSkills } from './DesktopSkills';
 import { DesktopExperience } from './DesktopExperience';
 import { DesktopEducation } from './DesktopEducation';
 import { DesktopCertifications } from './DesktopCertifications';
-import { DesktopContact } from './DesktopContact';
+// import { DesktopContact } from './DesktopContact';
 
 const SECTION_IDS = NAV_ITEMS.map((item) => item.id);
 
@@ -41,7 +41,7 @@ export function DesktopLayout({ isTablet = false }) {
           </div>
         </div>
 
-        <DesktopContact />
+        {/* <DesktopContact /> */}
       </main>
 
       <footer className="border-t border-line bg-card py-5 mt-4">

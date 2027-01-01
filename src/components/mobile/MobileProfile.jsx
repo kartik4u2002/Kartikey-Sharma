@@ -66,7 +66,7 @@ export function MobileProfile() {
               className="min-h-[44px]"
             />
             <a
-              href="#contact"
+              href={`mailto:${PROFILE.email}`}
               className="inline-flex items-center justify-center gap-2 w-full min-h-[44px] rounded border border-brand-border bg-card px-4 py-2 text-sm font-medium text-brand-ink hover:bg-brand-light transition-colors focus:outline-none focus:ring-2 focus:ring-focus/30"
             >
               <Send className="w-4 h-4" aria-hidden="true" />

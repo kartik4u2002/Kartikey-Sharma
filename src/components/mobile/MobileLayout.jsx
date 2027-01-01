@@ -7,7 +7,7 @@ import { MobileSkills } from './MobileSkills';
 import { MobileExperience } from './MobileExperience';
 import { MobileEducation } from './MobileEducation';
 import { MobileCertifications } from './MobileCertifications';
-import { MobileContact } from './MobileContact';
+// import { MobileContact } from './MobileContact';
 
 const SECTION_IDS = NAV_ITEMS.map((item) => item.id);
 
@@ -25,7 +25,7 @@ export function MobileLayout() {
         <MobileExperience />
         <MobileEducation />
         <MobileCertifications />
-        <MobileContact />
+        {/* <MobileContact /> */}
       </main>
 
       <footer className="border-t border-line bg-card px-4 py-4 text-center text-[11px] text-ink-secondary">

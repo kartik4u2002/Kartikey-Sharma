@@ -1,4 +1,5 @@
 import { ArrowRight, FolderGit2 } from 'lucide-react';
+import { PROFILE } from '../../data/profile';
 import { PROJECTS } from '../../data/projects';
 import { ProjectCard } from '../shared/ProjectCard';
 import { SectionHeading } from '../shared/SectionHeading';
@@ -12,7 +13,7 @@ export function DesktopProjects() {
           title="Featured Projects"
           rightSlot={
             <a
-              href="#contact"
+              href={`mailto:${PROFILE.email}`}
               className="inline-flex items-center gap-1 text-xs font-medium text-brand-ink hover:underline"
             >
               <span>Discuss a project</span>

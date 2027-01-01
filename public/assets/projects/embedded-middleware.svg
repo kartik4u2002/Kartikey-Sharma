@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 240" fill="none">
+  <rect width="640" height="240" fill="#F8FAFC" />
+  <path d="M0 40H640M0 80H640M0 120H640M0 160H640M0 200H640M80 0V240M160 0V240M240 0V240M320 0V240M400 0V240M480 0V240M560 0V240" stroke="#E2E8F0" stroke-width="1" />
+  <path d="M170 120H228M410 120H466" stroke="#0A66C2" stroke-width="2" stroke-dasharray="4 3" />
+  <path d="M223 115L231 120L223 125M461 115L469 120L461 125" stroke="#0A66C2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <!-- Hardware / Kernel -->
+  <rect x="40" y="68" width="130" height="104" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" />
+  <rect x="54" y="84" width="102" height="22" rx="4" fill="#EFF6FF" stroke="#BFDBFE" />
+  <text x="105" y="99" text-anchor="middle" fill="#0A66C2" font-family="Inter, sans-serif" font-size="10" font-weight="600">/dev/* &amp; sysfs</text>
+  <text x="54" y="128" fill="#191919" font-family="Inter, sans-serif" font-size="12" font-weight="600">Linux Drivers</text>
+  <text x="54" y="145" fill="#666666" font-family="Inter, sans-serif" font-size="10">IIO · V4L2 · TTY</text>
+  <text x="54" y="159" fill="#666666" font-family="Inter, sans-serif" font-size="10">Virtual LKM</text>
+  <!-- C11 Middleware -->
+  <rect x="236" y="58" width="174" height="124" rx="8" fill="#FFFFFF" stroke="#0A66C2" stroke-width="1.8" />
+  <rect x="252" y="74" width="142" height="22" rx="4" fill="#0A66C2" />
+  <text x="323" y="89" text-anchor="middle" fill="#FFFFFF" font-family="Inter, sans-serif" font-size="11" font-weight="600">C11 edm-daemon</text>
+  <text x="252" y="118" fill="#191919" font-family="Inter, sans-serif" font-size="12" font-weight="600">Middleware Core</text>
+  <text x="252" y="135" fill="#666666" font-family="Inter, sans-serif" font-size="10">libudev + epoll</text>
+  <text x="252" y="150" fill="#666666" font-family="Inter, sans-serif" font-size="10">7-State FSM + Recovery</text>
+  <text x="252" y="165" fill="#666666" font-family="Inter, sans-serif" font-size="10">SQLite WAL + UDS IPC</text>
+  <!-- FastAPI & React -->
+  <rect x="474" y="68" width="126" height="104" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" />
+  <rect x="488" y="84" width="98" height="22" rx="4" fill="#EFF6FF" stroke="#BFDBFE" />
+  <text x="537" y="99" text-anchor="middle" fill="#0A66C2" font-family="Inter, sans-serif" font-size="10" font-weight="600">REST + WS</text>
+  <text x="488" y="128" fill="#191919" font-family="Inter, sans-serif" font-size="12" font-weight="600">Control Plane</text>
+  <text x="488" y="145" fill="#666666" font-family="Inter, sans-serif" font-size="10">FastAPI Gateway</text>
+  <text x="488" y="159" fill="#666666" font-family="Inter, sans-serif" font-size="10">React Dashboard</text>
+</svg>

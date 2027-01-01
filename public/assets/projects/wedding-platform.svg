@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 240" fill="none">
+  <rect width="640" height="240" fill="#F8FAFC" />
+  <path d="M0 40H640M0 80H640M0 120H640M0 160H640M0 200H640M80 0V240M160 0V240M240 0V240M320 0V240M400 0V240M480 0V240M560 0V240" stroke="#E2E8F0" stroke-width="1" />
+  <!-- Browser Preview Frame -->
+  <rect x="96" y="34" width="268" height="172" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" />
+  <rect x="96" y="34" width="268" height="26" rx="8" fill="#F1F5F9" />
+  <circle cx="114" cy="47" r="3.5" fill="#CBD5E1" />
+  <circle cx="126" cy="47" r="3.5" fill="#CBD5E1" />
+  <circle cx="138" cy="47" r="3.5" fill="#CBD5E1" />
+  <rect x="154" y="41" width="170" height="12" rx="3" fill="#FFFFFF" />
+  <text x="162" y="50" fill="#64748B" font-family="Inter, sans-serif" font-size="8">/invite/unique-slug</text>
+  <rect x="116" y="76" width="228" height="58" rx="6" fill="#EFF6FF" stroke="#BFDBFE" />
+  <text x="230" y="102" text-anchor="middle" fill="#0A66C2" font-family="Inter, sans-serif" font-size="13" font-weight="600">Digital Invitation</text>
+  <text x="230" y="120" text-anchor="middle" fill="#475569" font-family="Inter, sans-serif" font-size="10">Custom Themes &amp; Shareable Link</text>
+  <rect x="116" y="148" width="108" height="38" rx="6" fill="#F8FAFC" stroke="#E2E8F0" />
+  <text x="170" y="171" text-anchor="middle" fill="#191919" font-family="Inter, sans-serif" font-size="10" font-weight="600">RSVP Tracker</text>
+  <rect x="236" y="148" width="108" height="38" rx="6" fill="#0A66C2" />
+  <text x="290" y="171" text-anchor="middle" fill="#FFFFFF" font-family="Inter, sans-serif" font-size="10" font-weight="600">Publish URL</text>
+  <!-- API + DB Stack -->
+  <rect x="404" y="54" width="140" height="58" rx="8" fill="#FFFFFF" stroke="#0A66C2" stroke-width="1.6" />
+  <text x="474" y="80" text-anchor="middle" fill="#191919" font-family="Inter, sans-serif" font-size="12" font-weight="600">Backend APIs</text>
+  <text x="474" y="96" text-anchor="middle" fill="#666666" font-family="Inter, sans-serif" font-size="10">Templates &amp; RSVP</text>
+  <rect x="404" y="130" width="140" height="58" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" />
+  <text x="474" y="156" text-anchor="middle" fill="#191919" font-family="Inter, sans-serif" font-size="12" font-weight="600">Database</text>
+  <text x="474" y="172" text-anchor="middle" fill="#666666" font-family="Inter, sans-serif" font-size="10">Slug Routing Store</text>
+  <path d="M364 108H404M474 112V130" stroke="#0A66C2" stroke-width="1.6" stroke-dasharray="3 3" />
+</svg>

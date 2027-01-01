@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 240" fill="none">
+  <rect width="640" height="240" fill="#F8FAFC" />
+  <path d="M0 40H640M0 80H640M0 120H640M0 160H640M0 200H640M80 0V240M160 0V240M240 0V240M320 0V240M400 0V240M480 0V240M560 0V240" stroke="#E2E8F0" stroke-width="1" />
+  <path d="M170 120H234M398 120H454" stroke="#0A66C2" stroke-width="2" stroke-dasharray="4 3" />
+  <path d="M229 115L237 120L229 125M449 115L457 120L449 125" stroke="#0A66C2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <!-- Sources -->
+  <rect x="40" y="66" width="130" height="108" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" />
+  <rect x="54" y="82" width="102" height="22" rx="4" fill="#EFF6FF" stroke="#BFDBFE" />
+  <text x="105" y="97" text-anchor="middle" fill="#0A66C2" font-family="Inter, sans-serif" font-size="10" font-weight="600">Jira · Logs · Docs</text>
+  <text x="54" y="128" fill="#191919" font-family="Inter, sans-serif" font-size="12" font-weight="600">3 MCP Servers</text>
+  <text x="54" y="145" fill="#666666" font-family="Inter, sans-serif" font-size="10">Hybrid RAG</text>
+  <text x="54" y="159" fill="#666666" font-family="Inter, sans-serif" font-size="10">pgvector + BM25</text>
+  <!-- LangGraph Engine -->
+  <rect x="242" y="62" width="156" height="116" rx="8" fill="#FFFFFF" stroke="#0A66C2" stroke-width="1.8" />
+  <rect x="258" y="78" width="124" height="22" rx="4" fill="#0A66C2" />
+  <text x="320" y="93" text-anchor="middle" fill="#FFFFFF" font-family="Inter, sans-serif" font-size="11" font-weight="600">IncidentIQ</text>
+  <text x="258" y="122" fill="#191919" font-family="Inter, sans-serif" font-size="12" font-weight="600">15-Node LangGraph</text>
+  <text x="258" y="139" fill="#666666" font-family="Inter, sans-serif" font-size="10">Evidence Verification</text>
+  <text x="258" y="154" fill="#666666" font-family="Inter, sans-serif" font-size="10">RBAC + Gemini</text>
+  <!-- HITL Output -->
+  <rect x="462" y="66" width="138" height="108" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" />
+  <rect x="476" y="82" width="32" height="24" rx="4" fill="#ECFDF5" stroke="#A7F3D0" />
+  <path d="M485 94L490 99L500 89" stroke="#059669" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+  <text x="476" y="128" fill="#191919" font-family="Inter, sans-serif" font-size="12" font-weight="600">Cited RCA Report</text>
+  <text x="476" y="145" fill="#666666" font-family="Inter, sans-serif" font-size="10">EV-xxx Citations</text>
+  <text x="476" y="159" fill="#666666" font-family="Inter, sans-serif" font-size="10">HITL Jira Approval</text>
+</svg>

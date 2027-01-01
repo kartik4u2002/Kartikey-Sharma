@@ -1,0 +1,117 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --color-canvas: 243 244 246;
+    --color-card: 255 255 255;
+    --color-subtle: 249 250 251;
+    --color-line: 229 231 235;
+    --color-ink-primary: 25 25 25;
+    --color-ink-secondary: 102 102 102;
+    --color-ink-muted: 107 114 128;
+
+    --color-brand: 10 102 194;
+    --color-brand-hover: 0 65 130;
+    --color-brand-ink: 10 102 194;
+    --color-brand-light: 239 246 255;
+    --color-brand-border: 191 219 254;
+    --color-focus-ring: 10 102 194;
+
+    --color-input-bg: 255 255 255;
+    --color-input-border: 209 213 219;
+
+    --color-warning-bg: 255 251 235;
+    --color-warning-border: 252 211 77;
+    --color-warning-text: 120 53 15;
+    --color-warning-icon: 217 119 6;
+
+    --color-success-bg: 236 253 245;
+    --color-success-border: 167 243 208;
+    --color-success-text: 6 95 70;
+    --color-success-icon: 5 150 105;
+
+    --color-danger-bg: 254 242 242;
+    --color-danger-border: 254 202 202;
+    --color-danger-text: 153 27 27;
+    --color-danger-icon: 220 38 38;
+
+    --color-info-bg: 239 246 255;
+    --color-info-border: 191 219 254;
+    --color-info-text: 30 58 138;
+    --color-info-icon: 10 102 194;
+
+    color-scheme: light;
+  }
+
+  html.dark,
+  .dark {
+    --color-canvas: 17 24 39;
+    --color-card: 31 41 55;
+    --color-subtle: 38 49 65;
+    --color-line: 55 65 81;
+    --color-ink-primary: 249 250 251;
+    --color-ink-secondary: 209 213 219;
+    --color-ink-muted: 156 163 175;
+
+    --color-brand: 37 99 235;
+    --color-brand-hover: 29 78 216;
+    --color-brand-ink: 96 165 250;
+    --color-brand-light: 30 58 95;
+    --color-brand-border: 59 130 246;
+    --color-focus-ring: 96 165 250;
+
+    --color-input-bg: 17 24 39;
+    --color-input-border: 75 85 99;
+
+    --color-warning-bg: 42 36 23;
+    --color-warning-border: 161 98 7;
+    --color-warning-text: 254 243 199;
+    --color-warning-icon: 251 191 36;
+
+    --color-success-bg: 14 42 33;
+    --color-success-border: 6 95 70;
+    --color-success-text: 209 250 229;
+    --color-success-icon: 52 211 153;
+
+    --color-danger-bg: 48 22 27;
+    --color-danger-border: 153 27 27;
+    --color-danger-text: 254 226 226;
+    --color-danger-icon: 248 113 113;
+
+    --color-info-bg: 23 37 64;
+    --color-info-border: 59 130 246;
+    --color-info-text: 219 234 254;
+    --color-info-icon: 96 165 250;
+
+    color-scheme: dark;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    color: rgb(var(--color-ink-primary));
+    background-color: rgb(var(--color-canvas));
+  }
+
+  body {
+    overflow-x: hidden;
+    background-color: rgb(var(--color-canvas));
+    color: rgb(var(--color-ink-primary));
+    transition: background-color 150ms ease, color 150ms ease;
+  }
+
+  section[id] {
+    scroll-margin-top: 76px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  body {
+    transition: none;
+  }
+}

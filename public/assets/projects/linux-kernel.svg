@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 240" fill="none">
+  <rect width="640" height="240" fill="#F8FAFC" />
+  <path d="M0 40H640M0 80H640M0 120H640M0 160H640M0 200H640M80 0V240M160 0V240M240 0V240M320 0V240M400 0V240M480 0V240M560 0V240" stroke="#E2E8F0" stroke-width="1" />
+  <!-- User Space Layer -->
+  <rect x="80" y="34" width="480" height="46" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" />
+  <text x="102" y="61" fill="#191919" font-family="Inter, sans-serif" font-size="12" font-weight="600">User Space &amp; System Calls</text>
+  <text x="538" y="61" text-anchor="end" fill="#666666" font-family="Inter, sans-serif" font-size="11">POSIX / Syscalls</text>
+  <!-- Syscall Boundary -->
+  <path d="M120 92H520" stroke="#0A66C2" stroke-width="1.5" stroke-dasharray="5 4" />
+  <!-- Kernel Space Layer -->
+  <rect x="80" y="106" width="480" height="98" rx="8" fill="#FFFFFF" stroke="#0A66C2" stroke-width="1.8" />
+  <rect x="98" y="120" width="136" height="68" rx="6" fill="#EFF6FF" stroke="#BFDBFE" />
+  <text x="166" y="148" text-anchor="middle" fill="#0A66C2" font-family="Inter, sans-serif" font-size="12" font-weight="600">Scheduler</text>
+  <text x="166" y="166" text-anchor="middle" fill="#475569" font-family="Inter, sans-serif" font-size="10">Process Lifecycle</text>
+  <rect x="252" y="120" width="136" height="68" rx="6" fill="#EFF6FF" stroke="#BFDBFE" />
+  <text x="320" y="148" text-anchor="middle" fill="#0A66C2" font-family="Inter, sans-serif" font-size="12" font-weight="600">Memory Mgmt</text>
+  <text x="320" y="166" text-anchor="middle" fill="#475569" font-family="Inter, sans-serif" font-size="10">Virtual Memory</text>
+  <rect x="406" y="120" width="136" height="68" rx="6" fill="#EFF6FF" stroke="#BFDBFE" />
+  <text x="474" y="148" text-anchor="middle" fill="#0A66C2" font-family="Inter, sans-serif" font-size="12" font-weight="600">VFS &amp; Drivers</text>
+  <text x="474" y="166" text-anchor="middle" fill="#475569" font-family="Inter, sans-serif" font-size="10">C Kernel Modules</text>
+</svg>
